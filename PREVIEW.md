@@ -1,3 +1,0 @@
-# PREVIEW DESKTOP APP
-
-<img width="758" height="1226" alt="previewDesktop" src="https://github.com/user-attachments/assets/04c6310c-564b-4c20-84f4-2de1fd46c6a1" />
